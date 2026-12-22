@@ -1,0 +1,13 @@
+# Corner Grove Apartments - Philadelphia, PA | Rent from $1,150
+
+> Corner Grove is at 601 W Cliveden St, Philadelphia, PA 19119. Rent runs from $1,150 to $1,970 a month across 4 listed units.
+
+## Highlights
+
+1. Corner Grove is at 601 W Cliveden St, Philadelphia, PA 19119. Rent runs from $1,150 to $1,970 a month across 4 listed units.
+2. Where is Corner Grove? 601 W Cliveden St, Philadelphia, PA 19119.
+3. How much is rent at Corner Grove? Studio: from $1,150; 1 bed: from $1,365; 2 beds: from $1,535.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/building/corner-grove-philadelphia-pa](https://www.aptologia.com/us/building/corner-grove-philadelphia-pa)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
