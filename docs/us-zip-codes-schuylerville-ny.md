@@ -1,0 +1,12 @@
+# Schuylerville, NY ZIP Code: 12871 (Map)
+
+> The ZIP code for Schuylerville, NY is 12871, in Saratoga County. 3,813 people live in it.
+
+## What the data shows
+
+1. The ZIP code for Schuylerville, NY is 12871, in Saratoga County. 3,813 people live in it.
+2. What is the ZIP code for Schuylerville, NY? 12871.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/schuylerville-ny](https://www.aptologia.com/us/zip-codes/schuylerville-ny)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
